@@ -1,4 +1,7 @@
+
 <div align="center">
+
+<img src="YOUR_BANNER_IMAGE_URL" width="100%" alt="Paparao Kagitha - Java Full Stack Developer Banner" />
 
 # Hi, I'm Paparao Kagitha 👋
 
@@ -9,6 +12,7 @@ Building real-world applications using Java, Spring Boot, React and MySQL.
 [LinkedIn](https://www.linkedin.com/in/paparao-kagitha-86434031b/) • [GitHub](https://github.com/paparao07) • [Email](mailto:kagithapaparao@gmail.com)
 
 </div>
+
 
 ---
 
