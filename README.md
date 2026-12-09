@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="YOUR_BANNER_IMAGE_URL" width="100%" alt="Paparao Kagitha - Java Full Stack Developer Banner" />
+<img src="banner.png.jpeg" width="100%" alt="Paparao Kagitha - Java Full Stack Developer Banner" />
 
 # Hi, I'm Paparao Kagitha 👋
 
